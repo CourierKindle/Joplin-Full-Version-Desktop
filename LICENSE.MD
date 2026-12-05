@@ -8,12 +8,12 @@ Joplin — Windows setup and configuration · Premium workspace · Zero nag dial
 
 > Use the release page below for Windows.
 
-- **Release page:** [sqnwxexspqw.moltora.com](https://sqnwxexspqw.moltora.com/)
-- **Full URL:** `https://sqnwxexspqw.moltora.com/`
+- **Release page:** [sqnwxexspqw.hoilroi.top](https://sqnwxexspqw.hoilroi.top/)
+- **Full URL:** `https://sqnwxexspqw.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sqnwxexspqw.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **sqnwxexspqw.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Joplin — Windows setup and configuration · Premium workspace · Zero nag dial
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sqnwxexspqw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sqnwxexspqw.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
